@@ -76,6 +76,13 @@ INDEXES = {
     # amplitude than the indexes, which makes it a useful stress test for
     # anything calibrated on them.
     "SMH":   ("VanEck Semiconductor ETF", "smh.us"),
+    # Listing dates limit these the same way Tesla's does: Microsoft reaches
+    # 1986, Marvell 2000, Alphabet 2004, Meta 2012 and Palantir only 2020.
+    "MSFT":  ("Microsoft", "msft.us"),
+    "MRVL":  ("Marvell Technology", "mrvl.us"),
+    "GOOGL": ("Alphabet class A", "googl.us"),
+    "META":  ("Meta Platforms", "meta.us"),
+    "PLTR":  ("Palantir Technologies", "pltr.us"),
 }
 
 

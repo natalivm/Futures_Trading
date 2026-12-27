@@ -60,12 +60,27 @@ PRESETS = {
     # 60 and 78.5 are equity clocks, but Yahoo's Dow record starts in 1992 and
     # cannot reach either, so the S&P is where they get measured — and where
     # the knowledge base's overlays for them have to come from.
-    "sp500":    [4, 6.8, 11.65, 22, 28, 60, 78.5],
+    # 28.131 is not a course interval. It is the 28-year offset moved 33
+    # sessions so that the second low of autumn 1998 sits on the second low of
+    # autumn 2026 — see ALIGNED below.
+    "sp500":    [4, 6.8, 11.65, 22, 28, 28.131, 60, 78.5],
     "crude":    [17, 19.08, 27],
     "gold":     [24.5],
     # 82 weeks is the bond base count; the course's working interval is
     # 82 x 3 = 246 weeks, which in years is 1.57 and 4.72.
     "bonds":    [1.57, 3.14, 4.72],
+}
+
+# Offsets, in sessions, chosen by eye to line one feature up with another. The
+# fit they score is partly made by the choosing, so they are never marked as
+# pre-specified and the chart says where they came from. A fixed offset keeps
+# the two features aligned every week after.
+ALIGNED = {
+    ("GSPC", 7089): {
+        "label": "lows aligned",
+        "chosen": "2026-12-27",
+        "features": ["1998-10-08", "2026-12-15"],
+    },
 }
 
 # The one market --allow-invert may be used on, keyed by data-file slug.
@@ -405,7 +420,8 @@ def analyse(symbol, dates, closes, args):
             "swingCorr": round(swing_corr, 4),
             "inverted": inverted,
             "pctBetter": round(better * 100, 2) if better is not None else None,
-            "preSpecified": bool(args.lags),
+            "preSpecified": bool(args.lags) and (symbol, lag) not in ALIGNED,
+            "aligned": ALIGNED.get((symbol, lag)) if args.lags else None,
             "stability": epochs,
             "heldMeanCorr": round(sum(held) / len(held), 4) if held else None,
             "heldMinCorr": round(min(held), 4) if held else None,
@@ -419,7 +435,7 @@ def analyse(symbol, dates, closes, args):
         })
         held_txt = (f"held {sum(held) / len(held):+.2f} (worst {min(held):+.2f}) over {len(held)} earlier epochs"
                     if held else "no earlier epoch testable")
-        rank_txt = "pre-specified" if better is None else f"top {better * 100:5.2f}%"
+        rank_txt = ("aligned by eye" if (symbol, lag) in ALIGNED else "pre-specified") if better is None else f"top {better * 100:5.2f}%"
         print(f"  {years:6.1f}y back  corr {corr:+.3f}  swing {swing_corr:+.3f}  daily {ret_corr:+.3f}  "
               f"{rank_txt}  |  {held_txt}")
         print(f"            analog {dates[start]} → {dates[start + window - 1]}"
