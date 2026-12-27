@@ -1,6 +1,6 @@
 # Cycle report
 
-Generated 2026-12-26 14:30 UTC from commit 33abebb.
+Generated 2026-12-27 16:09 UTC from commit 6c64354.
 
 ## Fetch log
 
@@ -8,69 +8,94 @@ Generated 2026-12-26 14:30 UTC from commit 33abebb.
 
 ^DJI
   yahoo: 8808 rows (1992-01-02 → 2026-12-24)
-  ! stooq ^dji: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  Dow Jones Industrial Average: 8808 rows (1992-01-02 → 2026-12-24), +4 new
+  ! stooq ^dji: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Dow Jones Industrial Average: 8808 rows (1992-01-02 → 2026-12-24), +0 new
 
 ^GSPC
   yahoo: 24864 rows (1927-12-30 → 2026-12-24)
-  ! stooq ^spx: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  S&P 500: 24870 rows (1927-12-30 → 2026-12-24), +4 new
+  ! stooq ^spx: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  S&P 500: 24870 rows (1927-12-30 → 2026-12-24), +0 new
 
 ^IXIC
   yahoo: 14090 rows (1971-02-05 → 2026-12-24)
-  ! stooq ^ndq: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  Nasdaq Composite: 14090 rows (1971-02-05 → 2026-12-24), +4 new
+  ! stooq ^ndq: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Nasdaq Composite: 14090 rows (1971-02-05 → 2026-12-24), +0 new
 
 ^NDX
   yahoo: 10389 rows (1985-10-01 → 2026-12-24)
-  ! stooq ^ndx: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  Nasdaq 100: 10389 rows (1985-10-01 → 2026-12-24), +4 new
+  ! stooq ^ndx: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Nasdaq 100: 10389 rows (1985-10-01 → 2026-12-24), +0 new
 
 ^RUT
   yahoo: 9898 rows (1987-09-10 → 2026-12-24)
-  ! stooq ^rut: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  Russell 2000: 9904 rows (1987-09-01 → 2026-12-24), +4 new
+  ! stooq ^rut: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Russell 2000: 9904 rows (1987-09-01 → 2026-12-24), +0 new
 
 ES=F
   yahoo: 6633 rows (2000-09-18 → 2026-12-24)
-  ! stooq es.f: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  E-mini S&P 500 continuous futures: 6633 rows (2000-09-18 → 2026-12-24), +4 new
+  ! stooq es.f: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  E-mini S&P 500 continuous futures: 6633 rows (2000-09-18 → 2026-12-24), +0 new
 
 CL=F
   yahoo: 6614 rows (2000-08-23 → 2026-12-24)
-  ! stooq cl.f: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  WTI crude oil continuous futures: 6614 rows (2000-08-23 → 2026-12-24), +4 new
+  ! stooq cl.f: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  WTI crude oil continuous futures: 6614 rows (2000-08-23 → 2026-12-24), +0 new
 
 GC=F
   yahoo: 6606 rows (2000-08-30 → 2026-12-24)
-  ! stooq gc.f: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  Gold continuous futures: 6606 rows (2000-08-30 → 2026-12-24), +4 new
+  ! stooq gc.f: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Gold continuous futures: 6606 rows (2000-08-30 → 2026-12-24), +0 new
 
 ZB=F
   yahoo: 6601 rows (2000-09-21 → 2026-12-24)
-  ! stooq zb.f: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  US 30-year Treasury bond futures: 6601 rows (2000-09-21 → 2026-12-24), +4 new
+  ! stooq zb.f: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  US 30-year Treasury bond futures: 6601 rows (2000-09-21 → 2026-12-24), +0 new
 
 TSLA
   yahoo: 4149 rows (2010-06-29 → 2026-12-24)
-  ! stooq tsla.us: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  Tesla: 4149 rows (2010-06-29 → 2026-12-24), +4 new
+  ! stooq tsla.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Tesla: 4149 rows (2010-06-29 → 2026-12-24), +0 new
 
 QQQ
   yahoo: 6993 rows (1999-03-10 → 2026-12-24)
-  ! stooq qqq.us: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  Invesco QQQ Trust: 6993 rows (1999-03-10 → 2026-12-24), +4 new
+  ! stooq qqq.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Invesco QQQ Trust: 6993 rows (1999-03-10 → 2026-12-24), +0 new
 
 SMH
   yahoo: 6680 rows (2000-06-05 → 2026-12-24)
-  ! stooq smh.us: https://stooq.com: <urlopen error timed out>; https://stooq.pl: <urlopen error timed out>
-  VanEck Semiconductor ETF: 6680 rows (2000-06-05 → 2026-12-24), +4 new
+  ! stooq smh.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  VanEck Semiconductor ETF: 6680 rows (2000-06-05 → 2026-12-24), +0 new
 
-12 file(s) updated.
-ES=F: 13644 fetched, 14419 on file (+80), 2024-06-18T04:00:00Z → 2026-12-24T18:00:00Z
-QQQ: 5058 fetched, 5314 on file (+25), 2023-12-11T14:00:00Z → 2026-12-24T18:00:00Z
-GC=F: 13676 fetched, 14454 on file (+80), 2024-06-18T04:00:00Z → 2026-12-24T18:00:00Z
-^GSPC: 5059 fetched, 5242 on file (+25), 2023-12-26T14:00:00Z → 2026-12-24T18:00:00Z
+MSFT
+  yahoo: 10276 rows (1986-03-13 → 2026-12-24)
+  ! stooq msft.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Microsoft: 10276 rows (1986-03-13 → 2026-12-24), +10276 new
+
+MRVL
+  yahoo: 6661 rows (2000-06-30 → 2026-12-24)
+  ! stooq mrvl.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Marvell Technology: 6661 rows (2000-06-30 → 2026-12-24), +6661 new
+
+GOOGL
+  yahoo: 5624 rows (2004-08-19 → 2026-12-24)
+  ! stooq googl.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Alphabet class A: 5624 rows (2004-08-19 → 2026-12-24), +5624 new
+
+META
+  yahoo: 3672 rows (2012-05-18 → 2026-12-24)
+  ! stooq meta.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Meta Platforms: 3672 rows (2012-05-18 → 2026-12-24), +3672 new
+
+PLTR
+  yahoo: 1567 rows (2020-09-30 → 2026-12-24)
+  ! stooq pltr.us: https://stooq.com: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'; https://stooq.pl: '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>T'
+  Palantir Technologies: 1567 rows (2020-09-30 → 2026-12-24), +1567 new
+
+17 file(s) updated.
+ES=F: 13639 fetched, 14419 on file (+0), 2024-06-18T04:00:00Z → 2026-12-24T18:00:00Z
+QQQ: 5058 fetched, 5314 on file (+0), 2023-12-11T14:00:00Z → 2026-12-24T18:00:00Z
+GC=F: 13671 fetched, 14454 on file (+0), 2024-06-18T04:00:00Z → 2026-12-24T18:00:00Z
+^GSPC: 5059 fetched, 5242 on file (+0), 2023-12-26T14:00:00Z → 2026-12-24T18:00:00Z
 ```
 
 ## Price files
@@ -83,10 +108,15 @@ GC=F: 13676 fetched, 14454 on file (+80), 2024-06-18T04:00:00Z → 2026-12-24T18
 | ES_F_hourly.csv | 14419 | 2024-06-18T04:00:00Z | 2026-12-24T18:00:00Z |
 | GC_F.csv | 6606 | 2000-08-30 | 2026-12-24 |
 | GC_F_hourly.csv | 14454 | 2024-06-18T04:00:00Z | 2026-12-24T18:00:00Z |
+| GOOGL.csv | 5624 | 2004-08-19 | 2026-12-24 |
 | GSPC.csv | 24870 | 1927-12-30 | 2026-12-24 |
 | GSPC_hourly.csv | 5242 | 2023-12-26T14:00:00Z | 2026-12-24T18:00:00Z |
 | IXIC.csv | 14090 | 1971-02-05 | 2026-12-24 |
+| META.csv | 3672 | 2012-05-18 | 2026-12-24 |
+| MRVL.csv | 6661 | 2000-06-30 | 2026-12-24 |
+| MSFT.csv | 10276 | 1986-03-13 | 2026-12-24 |
 | NDX.csv | 10389 | 1985-10-01 | 2026-12-24 |
+| PLTR.csv | 1567 | 2020-09-30 | 2026-12-24 |
 | QQQ.csv | 6993 | 1999-03-10 | 2026-12-24 |
 | QQQ_hourly.csv | 5314 | 2023-12-11T14:00:00Z | 2026-12-24T18:00:00Z |
 | RUT.csv | 9904 | 1987-09-01 | 2026-12-24 |
@@ -139,9 +169,9 @@ GSPC: 24870 bars, 1927-12-30 → 2026-12-24
 CL_F: 6613 bars, 2000-08-23 → 2026-12-24
   27y: not enough history (23.7y available)
     17.0y back  corr -0.386  swing +0.053  daily -0.011  pre-specified  |  held +0.63 (worst +0.63) over 1 earlier epochs
-            analog 2007-05-16 → 2009-12-10   forecast +10.3% over 230 bars
+            analog 2007-05-16 → 2009-12-10   forecast +10.4% over 230 bars
     19.1y back  corr +0.135  swing -0.036  daily +0.016  pre-specified  |  no earlier epoch testable
-            analog 2005-04-14 → 2007-11-12   forecast -24.2% over 230 bars
+            analog 2005-04-14 → 2007-11-12   forecast -24.3% over 230 bars
   wrote public/cycles/CL_F.json
 ```
 
@@ -156,19 +186,17 @@ GC_F: 6606 bars, 2000-08-30 → 2026-12-24
 
 ## Open search, every market
 
-Re-run by hand 2026-12-27 on the same prices; the 26 Dec run had failed here.
-
 ```
 
 CL_F: 6613 bars, 2000-08-23 → 2026-12-24
      8.3y back  corr +0.802  swing +0.329  daily +0.071  top  0.02%  |  held +0.12 (worst -0.20) over 3 earlier epochs
-            analog 2016-12-02 → 2018-08-31   forecast -31.9% over 230 bars
+            analog 2016-12-02 → 2018-08-31   forecast -32.0% over 230 bars
     21.5y back  corr +0.795  swing +0.432  daily +0.052  top  0.18%  |  no earlier epoch testable
-            analog 2003-08-28 → 2005-06-03   forecast +35.1% over 230 bars
+            analog 2003-08-28 → 2005-06-03   forecast +35.2% over 230 bars
     20.6y back  corr +0.760  swing -0.082  daily +0.052  top  1.13%  |  no earlier epoch testable
-            analog 2004-07-26 → 2006-04-26   forecast -18.6% over 230 bars
+            analog 2004-07-26 → 2006-04-26   forecast -18.7% over 230 bars
     18.3y back  corr +0.745  swing +0.232  daily +0.041  top  2.46%  |  held +0.80 (worst +0.80) over 1 earlier epochs
-            analog 2006-11-17 → 2008-08-19   forecast -38.0% over 230 bars
+            analog 2006-11-17 → 2008-08-19   forecast -38.1% over 230 bars
      5.0y back  corr +0.741  swing +0.251  daily +0.063  top  2.79%  |  held -0.06 (worst -0.34) over 3 earlier epochs
             analog 2020-03-13 → 2021-12-09   forecast +17.2% over 230 bars
   wrote public/cycles/CL_F.json
@@ -195,7 +223,7 @@ ES_F: 6633 bars, 2000-09-18 → 2026-12-24
             analog 2013-02-01 → 2014-10-29   forecast -7.0% over 230 bars
     22.3y back  corr +0.893  swing +0.086  daily +0.049  top  8.06%  |  no earlier epoch testable
             analog 2002-12-10 → 2004-08-25   forecast +13.4% over 230 bars
-    11.3y back  corr +0.873  swing +0.267  daily +0.007  top 13.52%  |  held +0.62 (worst +0.40) over 2 earlier epochs
+    11.3y back  corr +0.873  swing +0.267  daily +0.007  top 13.50%  |  held +0.62 (worst +0.40) over 2 earlier epochs
             analog 2013-12-16 → 2015-09-15   forecast +19.3% over 230 bars
   wrote public/cycles/ES_F.json
 
@@ -209,8 +237,21 @@ GC_F: 6606 bars, 2000-08-30 → 2026-12-24
      9.5y back  corr +0.821  swing +0.642  daily +0.150  top  2.24%  |  held +0.05 (worst -0.15) over 2 earlier epochs
             analog 2015-09-02 → 2017-06-05   forecast +6.8% over 230 bars
     19.7y back  corr +0.776  swing +0.584  daily +0.036  top  4.33%  |  no earlier epoch testable
-            analog 2005-06-17 → 2007-03-21   forecast +57.3% over 230 bars
+            analog 2005-06-17 → 2007-03-21   forecast +57.2% over 230 bars
   wrote public/cycles/GC_F.json
+
+GOOGL: 5624 bars, 2004-08-19 → 2026-12-24
+     4.5y back  corr +0.942  swing +0.322  daily +0.072  top  0.02%  |  held +0.26 (worst -0.05) over 3 earlier epochs
+            analog 2020-09-25 → 2022-06-24   forecast +3.3% over 230 bars
+    16.4y back  corr +0.923  swing +0.179  daily -0.021  top  0.81%  |  no earlier epoch testable
+            analog 2008-11-03 → 2010-08-03   forecast +4.0% over 230 bars
+    11.9y back  corr +0.923  swing +0.660  daily +0.061  top  0.86%  |  held +0.40 (worst +0.40) over 1 earlier epochs
+            analog 2013-05-10 → 2015-02-06   forecast +106.3% over 230 bars
+    20.3y back  corr +0.877  swing +0.276  daily +0.046  top  4.25%  |  no earlier epoch testable
+            analog 2004-11-16 → 2006-08-15   forecast +50.0% over 230 bars
+    10.1y back  corr +0.844  swing +0.303  daily +0.042  top  7.16%  |  held +0.55 (worst +0.26) over 2 earlier epochs
+            analog 2015-02-27 → 2016-11-22   forecast +58.3% over 230 bars
+  wrote public/cycles/GOOGL.json
 
 GSPC: 24870 bars, 1927-12-30 → 2026-12-24
     89.4y back  corr +0.949  swing +0.504  daily +0.123  top  0.00%  |  held -0.95 (worst -0.95) over 1 earlier epochs
@@ -238,6 +279,45 @@ IXIC: 14090 bars, 1971-02-05 → 2026-12-24
             analog 2013-05-21 → 2015-02-18   forecast -12.9% over 230 bars
   wrote public/cycles/IXIC.json
 
+META: 3672 bars, 2012-05-18 → 2026-12-24
+     7.6y back  corr +0.426  swing +0.408  daily +0.030  top  0.04%  |  held +0.86 (worst +0.86) over 1 earlier epochs
+            analog 2017-08-11 → 2019-05-13   forecast -2.8% over 230 bars
+     4.1y back  corr +0.403  swing +0.469  daily +0.078  top  0.57%  |  held +0.87 (worst +0.87) over 1 earlier epochs
+            analog 2021-02-22 → 2022-11-16   forecast +28.8% over 230 bars
+     6.3y back  corr +0.153  swing +0.416  daily +0.011  top 13.65%  |  held +0.80 (worst +0.80) over 1 earlier epochs
+            analog 2018-12-17 → 2020-09-15   forecast +20.9% over 230 bars
+     5.1y back  corr +0.022  swing +0.631  daily +0.049  top 22.42%  |  held +0.89 (worst +0.89) over 1 earlier epochs
+            analog 2020-03-04 → 2021-11-29   forecast -42.1% over 230 bars
+    10.9y back  corr +0.016  swing +0.358  daily +0.076  top 22.94%  |  no earlier epoch testable
+            analog 2014-05-08 → 2016-02-04   forecast +4.5% over 230 bars
+  wrote public/cycles/META.json
+
+MRVL: 6661 bars, 2000-06-30 → 2026-12-24
+     8.5y back  corr +0.889  swing +0.282  daily +0.083  top  0.02%  |  held -0.18 (worst -0.63) over 3 earlier epochs
+            analog 2016-09-08 → 2018-06-07   forecast +22.9% over 230 bars
+    20.4y back  corr +0.876  swing +0.085  daily -0.014  top  0.38%  |  no earlier epoch testable
+            analog 2004-10-05 → 2006-07-03   forecast -48.5% over 230 bars
+    16.4y back  corr +0.867  swing +0.302  daily +0.062  top  1.30%  |  held +0.85 (worst +0.85) over 1 earlier epochs
+            analog 2008-10-10 → 2010-07-12   forecast -23.3% over 230 bars
+    12.4y back  corr +0.856  swing +0.205  daily +0.104  top  1.83%  |  held -0.30 (worst -0.31) over 2 earlier epochs
+            analog 2012-11-02 → 2014-08-04   forecast +2.0% over 230 bars
+     4.8y back  corr +0.856  swing +0.297  daily +0.038  top  1.92%  |  held +0.37 (worst -0.07) over 3 earlier epochs
+            analog 2020-06-19 → 2022-03-17   forecast -64.2% over 230 bars
+  wrote public/cycles/MRVL.json
+
+MSFT: 10276 bars, 1986-03-13 → 2026-12-24
+    13.3y back  corr +0.766  swing +0.612  daily +0.097  top  0.01%  |  held -0.35 (worst -0.62) over 5 earlier epochs
+            analog 2011-11-23 → 2013-08-26   forecast +37.6% over 230 bars
+    15.6y back  corr +0.685  swing -0.009  daily +0.070  top  0.34%  |  held -0.11 (worst -0.73) over 4 earlier epochs
+            analog 2009-07-31 → 2011-04-28   forecast +30.2% over 230 bars
+    19.8y back  corr +0.633  swing +0.490  daily +0.177  top  0.86%  |  held +0.17 (worst -0.19) over 3 earlier epochs
+            analog 2005-06-14 → 2007-03-14   forecast +3.6% over 230 bars
+    21.0y back  corr +0.621  swing +0.554  daily +0.015  top  1.01%  |  held -0.05 (worst -0.64) over 3 earlier epochs
+            analog 2004-04-01 → 2005-12-28   forecast +22.2% over 230 bars
+    32.5y back  corr +0.532  swing +0.622  daily +0.005  top  2.17%  |  held -0.16 (worst -0.16) over 1 earlier epochs
+            analog 1992-08-27 → 1994-05-24   forecast +66.5% over 230 bars
+  wrote public/cycles/MSFT.json
+
 NDX: 10389 bars, 1985-10-01 → 2026-12-24
      4.8y back  corr +0.940  swing +0.409  daily +0.077  top  0.01%  |  held -0.04 (worst -0.83) over 5 earlier epochs
             analog 2020-06-04 → 2022-03-02   forecast -15.5% over 230 bars
@@ -250,6 +330,13 @@ NDX: 10389 bars, 1985-10-01 → 2026-12-24
      8.0y back  corr +0.897  swing +0.195  daily +0.001  top  1.64%  |  held +0.05 (worst -0.85) over 5 earlier epochs
             analog 2017-03-24 → 2018-12-20   forecast +45.9% over 230 bars
   wrote public/cycles/NDX.json
+
+PLTR: 1567 bars, 2020-09-30 → 2026-12-24
+     3.2y back  corr +0.209  swing +0.117  daily +0.024  top  0.27%  |  no earlier epoch testable
+            analog 2022-01-18 → 2023-10-17   forecast +86.3% over 230 bars
+     4.5y back  corr -0.014  swing -0.021  daily +0.133  top 18.06%  |  no earlier epoch testable
+            analog 2020-10-01 → 2022-06-30   forecast +11.3% over 230 bars
+  wrote public/cycles/PLTR.json
 
 QQQ: 6993 bars, 1999-03-10 → 2026-12-24
      4.8y back  corr +0.940  swing +0.408  daily +0.079  top  0.02%  |  held +0.16 (worst -0.53) over 4 earlier epochs
@@ -304,14 +391,14 @@ TSLA: 4149 bars, 2010-06-29 → 2026-12-24
   wrote public/cycles/TSLA.json
 
 ZB_F: 6601 bars, 2000-09-21 → 2026-12-24
-     4.2y back  corr +0.874  swing +0.436  daily +0.071  top  0.02%  |  held +0.21 (worst -0.62) over 4 earlier epochs
+     4.2y back  corr +0.874  swing +0.436  daily +0.070  top  0.02%  |  held +0.21 (worst -0.62) over 4 earlier epochs
             analog 2020-12-29 → 2022-09-27   forecast -1.8% over 230 bars
     20.3y back  corr +0.844  swing +0.231  daily +0.112  top  0.76%  |  no earlier epoch testable
             analog 2004-11-10 → 2006-08-11   forecast -1.7% over 230 bars
      8.4y back  corr +0.839  swing -0.026  daily +0.081  top  1.37%  |  held +0.24 (worst -0.26) over 3 earlier epochs
             analog 2016-10-31 → 2018-08-02   forecast +10.8% over 230 bars
     13.1y back  corr +0.833  swing +0.412  daily +0.034  top  1.87%  |  held -0.11 (worst -0.86) over 2 earlier epochs
-            analog 2012-01-27 → 2013-10-25   forecast +1.8% over 230 bars
+            analog 2012-01-27 → 2013-10-25   forecast +1.7% over 230 bars
      5.4y back  corr +0.688  swing +0.195  daily +0.049  top  9.81%  |  held -0.39 (worst -0.66) over 3 earlier epochs
             analog 2019-10-29 → 2021-07-28   forecast -15.6% over 230 bars
   wrote public/cycles/ZB_F.json
@@ -368,9 +455,9 @@ GSPC: 24870 bars, 1927-12-30 → 2026-12-24
 CL_F: 6613 bars, 2000-08-23 → 2026-12-24
   27y: not enough history (23.7y available)
     17.0y back  corr -0.386  swing +0.053  daily -0.011  pre-specified  |  held +0.63 (worst +0.63) over 1 earlier epochs
-            analog 2007-05-16 → 2009-12-10   forecast +10.3% over 230 bars
+            analog 2007-05-16 → 2009-12-10   forecast +10.4% over 230 bars
     19.1y back  corr +0.135  swing -0.036  daily +0.016  pre-specified  |  no earlier epoch testable
-            analog 2005-04-14 → 2007-11-12   forecast -24.2% over 230 bars
+            analog 2005-04-14 → 2007-11-12   forecast -24.3% over 230 bars
   wrote public/cycles/CL_F_named.json
 ```
 
@@ -435,7 +522,7 @@ inversion allowed on ZB_F — an upside-down match scores as a match, so read th
 ZB_F: 6601 bars, 2000-09-21 → 2026-12-24
      1.6y back  corr +0.325  swing +0.067  daily +0.012  pre-specified  |  held -0.17 (worst -0.81) over 4 earlier epochs
             analog 2023-08-31 → 2025-05-30
-     3.1y back  corr +0.538  swing +0.033  daily +0.014  pre-specified  |  held -0.04 (worst -0.74) over 4 earlier epochs
+     3.1y back  corr +0.537  swing +0.033  daily +0.014  pre-specified  |  held -0.04 (worst -0.74) over 4 earlier epochs
             analog 2022-02-03 → 2023-11-02   forecast +4.1% over 230 bars
      4.7y back  corr +0.445  swing +0.108  daily +0.088  pre-specified  |  held +0.07 (worst -0.40) over 3 earlier epochs
             analog 2020-07-08 → 2022-04-04   forecast -12.3% over 230 bars
@@ -451,11 +538,11 @@ CL_F
 
      cycle    price   swing   worst  weight   3-month
         4y  +0.649  +0.219  -0.08    0.00   -6.7%
-      6.8y  -0.249  -0.050  -0.61    0.00   -20.8%
+      6.8y  -0.249  -0.050  -0.61    0.00   -20.9%
     11.65y  -0.578  -0.009  -0.20    0.00   -7.4%
-       17y  -0.369  +0.093  +0.85    0.00   +5.9%
+       17y  -0.369  +0.093  +0.85    0.00   +6.0%
     19.08y  +0.194  +0.065  -0.09    0.00   -2.1%
-       22y  +0.717  +0.437     n/a    0.32   +28.8%
+       22y  +0.717  +0.437     n/a    0.32   +28.9%
      24.5y  — needs 26y of history
        27y  — needs 29y of history
        28y  — needs 30y of history
@@ -466,10 +553,10 @@ CL_F
       314y  — needs 316y of history
 
   Agreement
-    1 month    up             1 up / 0 down   lean +1.00   weighted +9.4%
-    3 months   up             1 up / 0 down   lean +1.00   weighted +28.8%
-    6 months   up             1 up / 0 down   lean +1.00   weighted +30.5%
-    12 months  up             1 up / 0 down   lean +1.00   weighted +45.7%
+    1 month    up             1 up / 0 down   lean +1.00   weighted +9.5%
+    3 months   up             1 up / 0 down   lean +1.00   weighted +28.9%
+    6 months   up             1 up / 0 down   lean +1.00   weighted +30.6%
+    12 months  up             1 up / 0 down   lean +1.00   weighted +45.9%
   wrote public/cycles/CL_F_composite.json
 
 DJI
@@ -507,7 +594,7 @@ ES_F
     11.65y  +0.893  +0.156  +0.18    0.16   -2.7%
        17y  -0.611  +0.074  +0.89    0.00   +2.6%
     19.08y  +0.807  -0.172  -0.82    0.00   -13.6%
-       22y  +0.799  -0.204     n/a    0.00   -3.9%
+       22y  +0.799  -0.204     n/a    0.00   -4.0%
      24.5y  -0.753  +0.338     n/a    0.21   -8.5%
        27y  — needs 29y of history
        28y  — needs 30y of history
@@ -561,7 +648,7 @@ GC_F
       6.8y  +0.278  -0.195  -0.01    0.00   +7.9%
     11.65y  -0.110  -0.007  -0.16    0.00   -23.2%
        17y  -0.057  -0.070  -0.02    0.00   +0.3%
-    19.08y  +0.150  -0.115  -0.07    0.00   +24.0%
+    19.08y  +0.150  -0.115  -0.07    0.00   +23.9%
        22y  +0.648  +0.072     n/a    0.00   -7.5%
      24.5y  — needs 26y of history
        27y  — needs 29y of history
@@ -590,11 +677,11 @@ GC_F_hourly
       6.8y  +0.582  -0.061  -0.52    0.00   -1.7%
     11.65y  +0.155  +0.024  -0.42    0.00   -0.1%
        17y  +0.440  +0.087  -0.59    0.00   +1.0%
-    19.08y  -0.400  +0.233  -0.38    0.00   +1.9%
+    19.08y  -0.399  +0.233  -0.38    0.00   +1.9%
        22y  +0.019  +0.026  -0.87    0.00   +3.3%
      24.5y  -0.057  +0.082  -0.79    0.00   +4.8%
-       27y  -0.346  -0.339  -0.67    0.00   +1.9%
-       28y  -0.288  -0.198  -0.46    0.00   +0.7%
+       27y  -0.345  -0.339  -0.67    0.00   +1.9%
+       28y  -0.287  -0.198  -0.46    0.00   +0.7%
        56y  — needs 58y of history
        60y  — needs 62y of history
      78.5y  — needs 80y of history
@@ -610,6 +697,32 @@ GC_F_hourly
   No cycle on this market clears the swing and epoch floors, so there is
   no composite to read. That is a result, not a gap.
   wrote public/cycles/GC_F_hourly_composite.json
+
+GOOGL
+  5624 bars, 2004-08-19 → 2026-12-24, window 440
+
+     cycle    price   swing   worst  weight   3-month
+        4y  -0.083  -0.100  +0.46    0.00   +19.4%
+      6.8y  +0.153  +0.225  +0.09    0.16   +7.9%
+    11.65y  +0.646  +0.022  +0.80    0.00   +55.3%
+       17y  -0.502  -0.229     n/a    0.00   -6.6%
+    19.08y  +0.556  -0.269     n/a    0.00   -27.9%
+       22y  — needs 24y of history
+     24.5y  — needs 26y of history
+       27y  — needs 29y of history
+       28y  — needs 30y of history
+       56y  — needs 58y of history
+       60y  — needs 62y of history
+     78.5y  — needs 80y of history
+      157y  — needs 159y of history
+      314y  — needs 316y of history
+
+  Agreement
+    1 month    down           0 up / 1 down   lean -1.00   weighted -36.6%
+    3 months   up             1 up / 0 down   lean +1.00   weighted +7.9%
+    6 months   up             1 up / 0 down   lean +1.00   weighted +41.3%
+    12 months  up             1 up / 0 down   lean +1.00   weighted +110.5%
+  wrote public/cycles/GOOGL_composite.json
 
 GSPC
   24870 bars, 1927-12-30 → 2026-12-24, window 440
@@ -698,6 +811,90 @@ IXIC
   no composite to read. That is a result, not a gap.
   wrote public/cycles/IXIC_composite.json
 
+META
+  3672 bars, 2012-05-18 → 2026-12-24, window 440
+
+     cycle    price   swing   worst  weight   3-month
+        4y  +0.363  -0.054  +0.86    0.00   +11.7%
+      6.8y  -0.456  +0.105  +0.92    0.00   +14.8%
+    11.65y  -0.142  +0.132     n/a    0.00   +10.5%
+       17y  — needs 19y of history
+    19.08y  — needs 21y of history
+       22y  — needs 24y of history
+     24.5y  — needs 26y of history
+       27y  — needs 29y of history
+       28y  — needs 30y of history
+       56y  — needs 58y of history
+       60y  — needs 62y of history
+     78.5y  — needs 80y of history
+      157y  — needs 159y of history
+      314y  — needs 316y of history
+
+  Agreement
+    1 month    no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    3 months   no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    6 months   no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    12 months  no usable cycle 0 up / 0 down   lean +0.00   weighted —
+
+  No cycle on this market clears the swing and epoch floors, so there is
+  no composite to read. That is a result, not a gap.
+  wrote public/cycles/META_composite.json
+
+MRVL
+  6661 bars, 2000-06-30 → 2026-12-24, window 440
+
+     cycle    price   swing   worst  weight   3-month
+        4y  -0.418  -0.539  -0.28    0.00   +6.5%
+      6.8y  +0.670  +0.160  -0.68    0.00   +130.1%
+    11.65y  +0.149  +0.036  +0.18    0.00   -62.6%
+       17y  +0.283  +0.085  +0.93    0.00   +23.7%
+    19.08y  -0.586  -0.207  -0.12    0.00   -63.5%
+       22y  +0.609  +0.218     n/a    0.08   +22.7%
+     24.5y  -0.049  -0.069     n/a    0.00   -5.9%
+       27y  — needs 29y of history
+       28y  — needs 30y of history
+       56y  — needs 58y of history
+       60y  — needs 62y of history
+     78.5y  — needs 80y of history
+      157y  — needs 159y of history
+      314y  — needs 316y of history
+
+  Agreement
+    1 month    up             1 up / 0 down   lean +1.00   weighted +4.5%
+    3 months   up             1 up / 0 down   lean +1.00   weighted +22.7%
+    6 months   up             1 up / 0 down   lean +1.00   weighted +43.8%
+    12 months  up             1 up / 0 down   lean +1.00   weighted +177.4%
+  wrote public/cycles/MRVL_composite.json
+
+MSFT
+  10276 bars, 1986-03-13 → 2026-12-24, window 440
+
+     cycle    price   swing   worst  weight   3-month
+        4y  +0.075  -0.085  -0.38    0.00   +9.8%
+      6.8y  +0.001  +0.147  -0.38    0.00   +4.6%
+    11.65y  -0.143  +0.022  -0.36    0.00   +6.5%
+       17y  +0.357  +0.049  -0.11    0.00   -1.2%
+    19.08y  -0.392  -0.284  -0.61    0.00   -16.7%
+       22y  +0.371  +0.178  -0.05    0.00   -13.6%
+     24.5y  -0.251  -0.001  +0.79    0.00   -9.4%
+       27y  -0.123  -0.038  +0.42    0.00   -1.9%
+       28y  +0.103  +0.126  -0.17    0.00   +17.7%
+       56y  — needs 58y of history
+       60y  — needs 62y of history
+     78.5y  — needs 80y of history
+      157y  — needs 159y of history
+      314y  — needs 316y of history
+
+  Agreement
+    1 month    no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    3 months   no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    6 months   no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    12 months  no usable cycle 0 up / 0 down   lean +0.00   weighted —
+
+  No cycle on this market clears the swing and epoch floors, so there is
+  no composite to read. That is a result, not a gap.
+  wrote public/cycles/MSFT_composite.json
+
 NDX
   10389 bars, 1985-10-01 → 2026-12-24, window 440
 
@@ -723,6 +920,35 @@ NDX
     6 months   down           0 up / 1 down   lean -1.00   weighted -6.4%
     12 months  up             1 up / 0 down   lean +1.00   weighted +7.3%
   wrote public/cycles/NDX_composite.json
+
+PLTR
+  1567 bars, 2020-09-30 → 2026-12-24, window 440
+
+     cycle    price   swing   worst  weight   3-month
+        4y  -0.115  -0.132     n/a    0.00   +4.6%
+      6.8y  — needs 9y of history
+    11.65y  — needs 13y of history
+       17y  — needs 19y of history
+    19.08y  — needs 21y of history
+       22y  — needs 24y of history
+     24.5y  — needs 26y of history
+       27y  — needs 29y of history
+       28y  — needs 30y of history
+       56y  — needs 58y of history
+       60y  — needs 62y of history
+     78.5y  — needs 80y of history
+      157y  — needs 159y of history
+      314y  — needs 316y of history
+
+  Agreement
+    1 month    no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    3 months   no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    6 months   no usable cycle 0 up / 0 down   lean +0.00   weighted —
+    12 months  no usable cycle 0 up / 0 down   lean +0.00   weighted —
+
+  No cycle on this market clears the swing and epoch floors, so there is
+  no composite to read. That is a result, not a gap.
+  wrote public/cycles/PLTR_composite.json
 
 QQQ
   6993 bars, 1999-03-10 → 2026-12-24, window 440
@@ -866,7 +1092,7 @@ ZB_F
     11.65y  -0.772  -0.173  +0.21    0.00   -3.5%
        17y  +0.141  -0.408  +0.21    0.00   -0.6%
     19.08y  +0.001  +0.082  -0.16    0.00   +6.4%
-       22y  -0.092  -0.175     n/a    0.00   +1.7%
+       22y  -0.092  -0.175     n/a    0.00   +1.6%
      24.5y  — needs 26y of history
        27y  — needs 29y of history
        28y  — needs 30y of history
@@ -964,7 +1190,7 @@ GC_F
 
   cycle year         n   up  up rate     mean   median    worst
   1 post-election    7    5      71%    13.0%    13.6%   -28.2%
-  2 midterm          7    3      43%     8.2%    -0.1%   -16.0%
+  2 midterm          7    3      43%     8.2%    -0.1%   -15.9%
   3 pre-election     6    5      83%    13.8%    16.2%   -10.4%
   4 election         6    6     100%    13.1%     7.7%     5.2%
 
@@ -973,6 +1199,18 @@ GC_F
 
 GC_F_hourly
   only 2 full calendar years — not enough to say anything
+
+GOOGL
+  22 full years, 2005–2026
+
+  cycle year         n   up  up rate     mean   median    worst
+  1 post-election    6    6     100%    73.1%    65.3%    32.9%
+  2 midterm          6    1      17%    -7.5%    -4.8%   -39.1%
+  3 pre-election     5    5     100%    38.4%    46.6%     8.7%
+  4 election         5    4      80%     4.5%     9.5%   -55.5%
+
+  Pre-election years up 100% of the time (5/5). Down years: none
+  wrote public/cycles/GOOGL_election.json
 
 GSPC
   99 full years, 1928–2026
@@ -1001,6 +1239,42 @@ IXIC
   Pre-election years up 85% of the time (11/13). Down years: 1987 (-5.2%), 2011 (-1.8%)
   wrote public/cycles/IXIC_election.json
 
+META
+  14 full years, 2013–2026
+
+  cycle year         n   up  up rate     mean   median    worst
+  1 post-election    4    4     100%    48.6%    38.3%    12.7%
+  2 midterm          4    2      50%    -8.9%    -7.0%   -64.2%
+  3 pre-election     3    3     100%    95.0%    56.6%    34.1%
+  4 election         3    3     100%    36.1%    33.1%     9.9%
+
+  Pre-election years up 100% of the time (3/3). Down years: none
+  wrote public/cycles/META_election.json
+
+MRVL
+  26 full years, 2001–2026
+
+  cycle year         n   up  up rate     mean   median    worst
+  1 post-election    7    6      86%    78.0%    63.3%   -23.1%
+  2 midterm          7    2      29%   -11.7%   -24.6%   -57.7%
+  3 pre-election     6    3      50%    22.7%    18.7%   -39.2%
+  4 election         6    4      67%    34.4%    68.1%   -52.3%
+
+  Pre-election years up 50% of the time (3/6). Down years: 2007 (-27.1%), 2011 (-25.3%), 2015 (-39.2%)
+  wrote public/cycles/MRVL_election.json
+
+MSFT
+  40 full years, 1987–2026
+
+  cycle year         n   up  up rate     mean   median    worst
+  1 post-election   10    8      80%    36.5%    45.6%    -5.6%
+  2 midterm         10    6      60%    23.4%    16.5%   -28.7%
+  3 pre-election    10    9      90%    50.8%    49.4%    -7.0%
+  4 election        10    6      60%     5.9%     7.5%   -62.9%
+
+  Pre-election years up 90% of the time (9/10). Down years: 2011 (-7.0%)
+  wrote public/cycles/MSFT_election.json
+
 NDX
   41 full years, 1986–2026
 
@@ -1012,6 +1286,9 @@ NDX
 
   Pre-election years up 100% of the time (10/10). Down years: none
   wrote public/cycles/NDX_election.json
+
+PLTR
+  only 6 full calendar years — not enough to say anything
 
 QQQ
   27 full years, 2000–2026
@@ -1213,12 +1490,12 @@ GC_F_hourly: 14454 hourly bars, 2024-06-18 → 2026-12-24 (920 calendar days, 15
    regardless — which is why the number that matters is the rank, not the rate.
 
 3. "Last month was upside down, the month before right side up."
-   lecture 444  n=32  lag1 +0.216 (band median +0.162, more negative than 30% of the band)
-                       lag2 -0.004 (band median +0.034, more positive than 37% of the band)
-   draconic     n=34  lag1 +0.287 (band median +0.161, more negative than 16% of the band)
-                       lag2 -0.093 (band median +0.034, more positive than 13% of the band)
-   synodic      n=30  lag1 +0.137 (band median +0.164, more negative than 59% of the band)
-                       lag2 -0.081 (band median +0.037, more positive than 12% of the band)
+   lecture 444  n=32  lag1 +0.214 (band median +0.160, more negative than 30% of the band)
+                       lag2 -0.005 (band median +0.033, more positive than 37% of the band)
+   draconic     n=34  lag1 +0.286 (band median +0.160, more negative than 16% of the band)
+                       lag2 -0.094 (band median +0.033, more positive than 12% of the band)
+   synodic      n=30  lag1 +0.135 (band median +0.163, more negative than 59% of the band)
+                       lag2 -0.082 (band median +0.036, more positive than 13% of the band)
 
 4. "This rally lasted longer, so the decline will last longer."
    lecture 444  n=1245 corr(length a month back, length now) -0.027  band median +0.001  rank 22%
@@ -1313,8 +1590,6 @@ a division counts as a hit within ±1 trading day(s) of a turn
 ```
 
 ## Projections scored against what arrived
-
-Re-run by hand 2026-12-27 on the same prices; the 26 Dec run had failed here.
 
 ```
 public/cycles/GSPC_named.json: 14 snapshots, 2026-11-08 → 2026-12-26
@@ -1435,4 +1710,13 @@ By cycle, over every elapsed projection:
 3 call(s) on the register. A call is graded from the file it was
 written into; nothing here re-reads what anyone meant.
 wrote public/cycles/calls_scored.json
+```
+
+## Ad-hoc: ^DJI at 60 year(s), window 440
+
+```
+
+DJI: 8808 bars, 1992-01-02 → 2026-12-24
+  60y: not enough history (33.2y available)
+  no offsets scored
 ```
