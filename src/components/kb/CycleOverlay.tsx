@@ -339,7 +339,7 @@ export default function CycleOverlay({ series, label, lagYears, caption }: Props
             the duplication this caption used to be. */}
         {caption ?? 'The axis is this market’s own price. Overlay scales each window to its own range — ' +
                     'the way the course slides draw them — so the analog’s prices are the ones in the legend.'}
-        {exact && !match.preSpecified &&
+        {exact && !match.preSpecified && !match.aligned &&
           ' Found by searching, so read the swing and worst-epoch scores first.'}
       </figcaption>
     </figure>
