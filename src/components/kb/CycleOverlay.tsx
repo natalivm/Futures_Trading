@@ -16,6 +16,8 @@ interface Match {
   /** Today's forward dates the projected path is drawn on. */
   forecastDates?: string[];
   preSpecified?: boolean;
+  /** Set when the offset was moved by eye to line two features up. */
+  aligned?: { label: string; chosen: string; features: [string, string] } | null;
 }
 
 interface Report {
@@ -241,10 +243,19 @@ export default function CycleOverlay({ series, label, lagYears, caption }: Props
           {report.matches.map((m, i) => (
             <button key={m.lagYears} className={i === pick ? 'on' : ''}
                     onClick={() => { setPick(i); setExact(true); }}>
-              {m.lagYears.toFixed(1)}y
+              {m.lagYears.toFixed(1)}y{m.aligned ? ` · ${m.aligned.label}` : ''}
             </button>
           ))}
         </div>
+      )}
+
+      {match.aligned && (
+        <p className="kb-offset-note">
+          Moved by hand on {match.aligned.chosen} so the low of {match.aligned.features[0]} sits on the low
+          of {match.aligned.features[1]}. That is why it fits better, and it is not a better forecast: across
+          817 past dates, sliding the 28-year offset to its best fit called the next one, three and six
+          months no better than leaving it alone.
+        </p>
       )}
 
       <svg viewBox={`0 0 ${w} ${h}`} className="kb-demo-chart" role="img"
