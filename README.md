@@ -18,4 +18,4 @@ npm install
 npm run dev
 ```
 
-The site deploys to GitHub Pages on every push to `main`; the AI server deploys from `worker/` once its secrets are set.
+The site deploys to GitHub Pages on every push to `main` and after each weekly price update; the AI server deploys from `worker/` once its secrets are set.

@@ -36,6 +36,7 @@ export interface KbCategory {
 
 const TODAY = '2026-11-08';
 const TODAY_NOV21 = '2026-11-21';
+const TODAY_DEC27 = '2026-12-27';
 
 // ── The course ──
 
@@ -1090,9 +1091,9 @@ const lunarOverlay: KbArticle = {
 const forecastNov21: KbArticle = {
   id: 'forecast-2026-11-21',
   title: '21 November 2026 \u2014 our own call, pre-registered',
-  summary: 'After an 8.6% week: probably not the final low, but a higher month. Levels stated in advance, graded mechanically.',
+  summary: 'After an 8.6% week: a lower low first, then a higher month. Both predictions landed; the confirmation level misled.',
   source: 'cycles/calls.json, graded by cycles/score_calls.py',
-  updated: TODAY_NOV21,
+  updated: TODAY_DEC27,
   body: [
     'Both other entries in this journal are marked down for the same thing: neither said what would prove it wrong. Making that complaint and then declining to submit to it would be worth nothing, so this is a call on the register, written before its window opened, with its levels and dates fixed and a scorer that grades it without reading a word of prose.',
     { kind: 'heading', text: 'The question, and the only part of it with a real sample' },
@@ -1141,6 +1142,24 @@ const forecastNov21: KbArticle = {
         ['Invalidation', 'A close below 6,220 voids the read', 'the fat-tail branch'],
       ],
     },
+    { kind: 'heading', text: 'How it resolved, on prices through 24 December' },
+    {
+      kind: 'table',
+      caption: 'S&P 500 closes, graded by cycles/score_calls.py. The checks are unchanged since 21 November.',
+      head: ['Check', 'Result', 'What happened'],
+      rows: [
+        ['A close below 6,910.39 before 18 Dec', 'Hit', '6,893.46 on 15 Dec'],
+        ['Higher than 6,910.39 on 22 Dec', 'Hit', '7,318.07, up 5.9%'],
+        ['A close above 7,175.83 before 18 Dec', 'Triggered', '7,237.17 on 23 Nov'],
+        ['A close below 6,220 voids the read', 'Open to 29 Jan', 'Lowest close so far 6,893.46'],
+      ],
+    },
+    {
+      kind: 'callout',
+      tone: 'warn',
+      title: 'Two of two, and the confirmation level was still wrong',
+      text: 'The close above 7,175.83 was meant to confirm that the low was in. It triggered on the first session, and the market then closed below the 20 November low on 15 December. Anyone who treated it as an all-clear was early by three weeks. The two predictions were base rates of roughly three in four and two in three, so both landing is an ordinary outcome and not evidence of skill.',
+    },
     {
       kind: 'callout',
       tone: 'key',
@@ -1166,15 +1185,38 @@ const projectionScorecard: KbArticle = {
   title: 'What our own overlays projected, and what arrived',
   summary: 'The weekly scan rewrites itself, so it could never be wrong. Git kept the old copies \u2014 here they are, scored.',
   source: 'cycles/score_projections.py, read back from the git history of public/cycles/*_named.json',
-  updated: TODAY_NOV21,
+  updated: TODAY_DEC27,
   body: [
     'Every other overlay on these pages is drawn from today. The workflow rewrites the scan in place each week, so the projected path always starts at the last bar and has never yet had the chance to be wrong. That is a comfortable way to run a forecasting tool and a useless one. Git kept every earlier version of those files, which means the record existed all along and only had to be read back out.',
-    { kind: 'heading', text: 'The first two scored windows, and they are brutal' },
+    { kind: 'heading', text: 'Seven forecast dates, scored through 24 December' },
     { kind: 'scorecard', series: 'GSPC',
       caption: 'Each named cycle\u2019s projection from the chosen date, dashed, against the S&P that followed, solid. Both share the anchor close, so the gap between them is the error in points.' },
     {
       kind: 'table',
-      caption: 'Projections made on 6 and 13 November 2026, scored on the bars that have since elapsed.',
+      caption: 'S&P 500. Each weekly scan, scored from its own date to 24 December 2026.',
+      head: ['Made', 'Cycles', 'Called up', 'Called down', 'Actual', 'Direction right'],
+      rows: [
+        ['6 Nov', '5', '3', '2', '+0.7%', '3 of 5'],
+        ['13 Nov', '7', '5', '2', '\u22121.7%', '2 of 7'],
+        ['20 Nov', '7', '4', '3', '+7.5%', '4 of 7'],
+        ['27 Nov', '7', '4', '3', '+1.8%', '4 of 7'],
+        ['4 Dec', '7', '4', '3', '+1.8%', '4 of 7'],
+        ['11 Dec', '7', '3', '4', '+5.2%', '3 of 7'],
+        ['18 Dec', '7', '3', '4', '+1.8%', '3 of 7'],
+      ],
+    },
+    {
+      kind: 'list',
+      items: [
+        'Direction was right on 23 of 47 projections, 49%. Always saying “up” would have scored 85% on the same windows. Mean daily correlation is +0.02.',
+        'The 6.8-year offset, the one that called the November fall, was projecting a drop of 12\u201315% by 24 December from its 27 November to 11 December scans. The market rose from all three dates.',
+        'The 78.5-year offset has the best record so far: direction right 5 times in 6, daily correlation +0.35. All seven windows end on the same day and overlap, so this is closer to one test than to six.',
+      ],
+    },
+    { kind: 'heading', text: 'As it stood on 21 November: the first two windows' },
+    {
+      kind: 'table',
+      caption: 'Projections made on 6 and 13 November 2026, scored through 20 November.',
       head: ['Made', 'Cycles', 'Called up', 'Called down', 'Actual', 'Direction right'],
       rows: [
         ['6 Nov', '5', '4', '1', '\u22126.3%', '1 of 5'],

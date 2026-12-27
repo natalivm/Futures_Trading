@@ -3,6 +3,14 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # The weekly scan commits with GITHUB_TOKEN, and GitHub does not start push
+  # workflows for those commits. Without this the site keeps the old charts
+  # until somebody pushes by hand.
+  workflow_run:
+    workflows: ['Update prices and rescan cycles']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -15,9 +23,12 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20

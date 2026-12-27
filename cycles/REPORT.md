@@ -156,6 +156,8 @@ GC_F: 6606 bars, 2000-08-30 → 2026-12-24
 
 ## Open search, every market
 
+Re-run by hand 2026-12-27 on the same prices; the 26 Dec run had failed here.
+
 ```
 
 CL_F: 6613 bars, 2000-08-23 → 2026-12-24
@@ -197,21 +199,127 @@ ES_F: 6633 bars, 2000-09-18 → 2026-12-24
             analog 2013-12-16 → 2015-09-15   forecast +19.3% over 230 bars
   wrote public/cycles/ES_F.json
 
-ES_F_hourly: 14419 bars, 2024-06-18T04:00:00Z → 2026-12-24T18:00:00Z
-Traceback (most recent call last):
-  File "/home/runner/work/Futures_Trading/Futures_Trading/cycles/find_cycles.py", line 567, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/Futures_Trading/Futures_Trading/cycles/find_cycles.py", line 535, in main
-    report = analyse(slug, dates, closes, args)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Futures_Trading/Futures_Trading/cycles/find_cycles.py", line 416, in analyse
-    "forecastDates": business_days_after(dates[-1], len(projected)),
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Futures_Trading/Futures_Trading/cycles/find_cycles.py", line 232, in business_days_after
-    day = dt.date.fromisoformat(last_date)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ValueError: Invalid isoformat string: '2026-12-24T18:00:00Z'
+GC_F: 6606 bars, 2000-08-30 → 2026-12-24
+    14.4y back  corr +0.872  swing +0.681  daily +0.121  top  0.02%  |  held +0.40 (worst +0.29) over 2 earlier epochs
+            analog 2010-10-11 → 2012-07-09   forecast -22.8% over 230 bars
+    18.0y back  corr +0.853  swing +0.218  daily +0.081  top  0.37%  |  held -0.10 (worst -0.10) over 1 earlier epochs
+            analog 2007-03-30 → 2008-12-24   forecast +56.4% over 230 bars
+     5.5y back  corr +0.835  swing +0.009  daily +0.049  top  1.26%  |  held +0.47 (worst -0.03) over 3 earlier epochs
+            analog 2019-10-03 → 2021-07-01   forecast +6.9% over 230 bars
+     9.5y back  corr +0.821  swing +0.642  daily +0.150  top  2.24%  |  held +0.05 (worst -0.15) over 2 earlier epochs
+            analog 2015-09-02 → 2017-06-05   forecast +6.8% over 230 bars
+    19.7y back  corr +0.776  swing +0.584  daily +0.036  top  4.33%  |  no earlier epoch testable
+            analog 2005-06-17 → 2007-03-21   forecast +57.3% over 230 bars
+  wrote public/cycles/GC_F.json
+
+GSPC: 24870 bars, 1927-12-30 → 2026-12-24
+    89.4y back  corr +0.949  swing +0.504  daily +0.123  top  0.00%  |  held -0.95 (worst -0.95) over 1 earlier epochs
+            analog 1935-08-27 → 1937-05-27   forecast -31.2% over 230 bars
+    74.6y back  corr +0.946  swing +0.524  daily +0.075  top  0.05%  |  held -0.21 (worst -0.86) over 4 earlier epochs
+            analog 1950-07-05 → 1952-04-08   forecast +10.6% over 230 bars
+    28.2y back  corr +0.938  swing +0.382  daily +0.110  top  0.15%  |  held +0.31 (worst -0.01) over 5 earlier epochs
+            analog 1997-01-08 → 1998-10-02   forecast +27.9% over 230 bars
+    30.3y back  corr +0.938  swing +0.251  daily +0.051  top  0.16%  |  held +0.36 (worst -0.73) over 5 earlier epochs
+            analog 1994-11-21 → 1996-08-16   forecast +44.4% over 230 bars
+     4.8y back  corr +0.936  swing +0.381  daily +0.041  top  0.31%  |  held -0.16 (worst -0.88) over 5 earlier epochs
+            analog 2020-06-18 → 2022-03-16   forecast -4.7% over 230 bars
+  wrote public/cycles/GSPC.json
+
+IXIC: 14090 bars, 1971-02-05 → 2026-12-24
+    32.6y back  corr +0.937  swing +0.416  daily +0.036  top  0.01%  |  held -0.03 (worst -0.59) over 4 earlier epochs
+            analog 1992-08-11 → 1994-05-06   forecast +15.8% over 230 bars
+     4.8y back  corr +0.934  swing +0.362  daily +0.091  top  0.09%  |  held -0.19 (worst -0.88) over 5 earlier epochs
+            analog 2020-06-04 → 2022-03-02   forecast -16.2% over 230 bars
+    34.3y back  corr +0.922  swing +0.054  daily +0.103  top  0.41%  |  held +0.28 (worst -0.32) over 3 earlier epochs
+            analog 1990-11-13 → 1992-08-10   forecast +21.4% over 230 bars
+    30.2y back  corr +0.903  swing +0.159  daily +0.109  top  1.22%  |  held +0.47 (worst +0.29) over 4 earlier epochs
+            analog 1994-12-20 → 1996-09-16   forecast +36.6% over 230 bars
+    11.8y back  corr +0.903  swing +0.448  daily +0.031  top  1.26%  |  held -0.01 (worst -0.89) over 5 earlier epochs
+            analog 2013-05-21 → 2015-02-18   forecast -12.9% over 230 bars
+  wrote public/cycles/IXIC.json
+
+NDX: 10389 bars, 1985-10-01 → 2026-12-24
+     4.8y back  corr +0.940  swing +0.409  daily +0.077  top  0.01%  |  held -0.04 (worst -0.83) over 5 earlier epochs
+            analog 2020-06-04 → 2022-03-02   forecast -15.5% over 230 bars
+    34.4y back  corr +0.915  swing +0.250  daily +0.083  top  0.41%  |  held +0.84 (worst +0.84) over 1 earlier epochs
+            analog 1990-10-30 → 1992-07-27   forecast +14.6% over 230 bars
+    11.8y back  corr +0.903  swing +0.431  daily +0.050  top  1.02%  |  held +0.14 (worst -0.90) over 5 earlier epochs
+            analog 2013-05-22 → 2015-02-19   forecast -8.6% over 230 bars
+    28.9y back  corr +0.903  swing +0.145  daily -0.003  top  1.07%  |  held +0.28 (worst -0.21) over 2 earlier epochs
+            analog 1996-05-02 → 1998-01-28   forecast +68.2% over 230 bars
+     8.0y back  corr +0.897  swing +0.195  daily +0.001  top  1.64%  |  held +0.05 (worst -0.85) over 5 earlier epochs
+            analog 2017-03-24 → 2018-12-20   forecast +45.9% over 230 bars
+  wrote public/cycles/NDX.json
+
+QQQ: 6993 bars, 1999-03-10 → 2026-12-24
+     4.8y back  corr +0.940  swing +0.408  daily +0.079  top  0.02%  |  held +0.16 (worst -0.53) over 4 earlier epochs
+            analog 2020-06-04 → 2022-03-02   forecast -15.6% over 230 bars
+    11.8y back  corr +0.903  swing +0.427  daily +0.045  top  0.79%  |  held +0.20 (worst -0.03) over 2 earlier epochs
+            analog 2013-05-22 → 2015-02-19   forecast -8.8% over 230 bars
+     8.0y back  corr +0.897  swing +0.195  daily +0.005  top  1.16%  |  held +0.21 (worst -0.45) over 3 earlier epochs
+            analog 2017-03-24 → 2018-12-20   forecast +45.8% over 230 bars
+    18.8y back  corr +0.883  swing +0.143  daily +0.099  top  2.28%  |  held -0.87 (worst -0.87) over 1 earlier epochs
+            analog 2006-05-25 → 2008-02-25   forecast -39.5% over 230 bars
+    22.5y back  corr +0.874  swing +0.131  daily +0.031  top  3.83%  |  no earlier epoch testable
+            analog 2002-08-30 → 2004-05-28   forecast -4.9% over 230 bars
+  wrote public/cycles/QQQ.json
+
+RUT: 9904 bars, 1987-09-01 → 2026-12-24
+    12.4y back  corr +0.940  swing +0.237  daily +0.028  top  0.01%  |  held -0.28 (worst -0.79) over 5 earlier epochs
+            analog 2012-10-19 → 2014-07-23   forecast +13.9% over 230 bars
+    32.5y back  corr +0.938  swing +0.077  daily +0.100  top  0.10%  |  held +0.61 (worst +0.61) over 1 earlier epochs
+            analog 1992-09-18 → 1994-06-15   forecast +10.6% over 230 bars
+    30.2y back  corr +0.935  swing +0.359  daily +0.076  top  0.25%  |  held +0.07 (worst +0.07) over 1 earlier epochs
+            analog 1995-01-19 → 1996-10-14   forecast +36.0% over 230 bars
+    34.4y back  corr +0.935  swing +0.264  daily +0.087  top  0.46%  |  no earlier epoch testable
+            analog 1990-10-31 → 1992-07-28   forecast +19.0% over 230 bars
+    22.3y back  corr +0.921  swing +0.391  daily +0.092  top  2.33%  |  held -0.25 (worst -0.45) over 3 earlier epochs
+            analog 2002-12-11 → 2004-09-09   forecast +17.4% over 230 bars
+  wrote public/cycles/RUT.json
+
+SMH: 6680 bars, 2000-06-05 → 2026-12-24
+     8.6y back  corr +0.935  swing +0.551  daily +0.045  top  0.02%  |  held -0.28 (worst -0.77) over 3 earlier epochs
+            analog 2016-08-29 → 2018-05-29   forecast +17.2% over 230 bars
+    22.5y back  corr +0.932  swing +0.298  daily +0.035  top  0.20%  |  no earlier epoch testable
+            analog 2002-09-04 → 2004-06-02   forecast -26.2% over 230 bars
+    11.3y back  corr +0.926  swing +0.306  daily +0.072  top  0.58%  |  held +0.47 (worst -0.00) over 2 earlier epochs
+            analog 2013-11-15 → 2015-08-17   forecast +48.4% over 230 bars
+     4.7y back  corr +0.894  swing +0.186  daily +0.127  top  3.25%  |  held +0.00 (worst -0.51) over 4 earlier epochs
+            analog 2020-06-25 → 2022-03-23   forecast -19.0% over 230 bars
+    16.4y back  corr +0.884  swing +0.086  daily +0.087  top  4.47%  |  held -0.80 (worst -0.80) over 1 earlier epochs
+            analog 2008-10-17 → 2010-07-19   forecast +32.4% over 230 bars
+  wrote public/cycles/SMH.json
+
+TSLA: 4149 bars, 2010-06-29 → 2026-12-24
+     8.3y back  corr +0.845  swing +0.837  daily +0.036  top  0.03%  |  held +0.66 (worst +0.66) over 1 earlier epochs
+            analog 2016-11-29 → 2018-08-28   forecast -23.3% over 230 bars
+     4.1y back  corr +0.614  swing +0.407  daily +0.056  top  2.54%  |  held +0.31 (worst +0.03) over 2 earlier epochs
+            analog 2021-02-18 → 2022-11-14   forecast +18.5% over 230 bars
+    11.3y back  corr +0.566  swing +0.166  daily +0.028  top  3.86%  |  no earlier epoch testable
+            analog 2013-12-02 → 2015-08-31   forecast -6.0% over 230 bars
+    12.2y back  corr +0.510  swing +0.249  daily +0.107  top  7.99%  |  no earlier epoch testable
+            analog 2013-01-02 → 2014-09-30   forecast +1.6% over 230 bars
+    13.8y back  corr +0.491  swing +0.482  daily +0.047  top  9.69%  |  no earlier epoch testable
+            analog 2011-05-16 → 2013-02-13   forecast +392.0% over 230 bars
+  wrote public/cycles/TSLA.json
+
+ZB_F: 6601 bars, 2000-09-21 → 2026-12-24
+     4.2y back  corr +0.874  swing +0.436  daily +0.071  top  0.02%  |  held +0.21 (worst -0.62) over 4 earlier epochs
+            analog 2020-12-29 → 2022-09-27   forecast -1.8% over 230 bars
+    20.3y back  corr +0.844  swing +0.231  daily +0.112  top  0.76%  |  no earlier epoch testable
+            analog 2004-11-10 → 2006-08-11   forecast -1.7% over 230 bars
+     8.4y back  corr +0.839  swing -0.026  daily +0.081  top  1.37%  |  held +0.24 (worst -0.26) over 3 earlier epochs
+            analog 2016-10-31 → 2018-08-02   forecast +10.8% over 230 bars
+    13.1y back  corr +0.833  swing +0.412  daily +0.034  top  1.87%  |  held -0.11 (worst -0.86) over 2 earlier epochs
+            analog 2012-01-27 → 2013-10-25   forecast +1.8% over 230 bars
+     5.4y back  corr +0.688  swing +0.195  daily +0.049  top  9.81%  |  held -0.39 (worst -0.66) over 3 earlier epochs
+            analog 2019-10-29 → 2021-07-28   forecast -15.6% over 230 bars
+  wrote public/cycles/ZB_F.json
+
+ZB_F_weekly: 1365 bars, 2000-09-18 → 2026-11-06
+     3.5y back  corr -0.370  swing +0.016  daily +0.096  top  0.59%  |  no earlier epoch testable
+            analog 2001-08-13 → 2010-01-11   forecast +36.2% over 230 bars
+  wrote public/cycles/ZB_F_weekly.json
 ```
 
 ## Named-cycle overlays (equities)
@@ -1206,11 +1314,53 @@ a division counts as a hit within ±1 trading day(s) of a turn
 
 ## Projections scored against what arrived
 
+Re-run by hand 2026-12-27 on the same prices; the 26 Dec run had failed here.
+
 ```
-public/cycles/GSPC_named.json: 1 snapshots, 2026-12-19 → 2026-12-19
+public/cycles/GSPC_named.json: 14 snapshots, 2026-11-08 → 2026-12-26
 actual prices through 2026-12-24
 
 made          lag yr  bars through       projected    actual   dir  daily r  path r
+2026-11-06      4.00    33 2026-12-24        -1.7%     +0.7%    no    +0.12   -0.52
+2026-11-06      6.80    33 2026-12-24       -11.7%     +0.7%    no    -0.09   -0.11
+2026-11-06     11.65    33 2026-12-24        +3.3%     +0.7%   yes    -0.23   -0.58
+2026-11-06     22.00    33 2026-12-24       +11.2%     +0.7%   yes    -0.02   -0.59
+2026-11-06     28.00    33 2026-12-24       +10.7%     +0.7%   yes    -0.25   -0.61
+2026-11-13      4.00    28 2026-12-24        -0.2%     -1.7%   yes    -0.06   -0.22
+2026-11-13      6.80    28 2026-12-24        -7.3%     -1.7%   yes    -0.05   -0.11
+2026-11-13     11.65    28 2026-12-24        +1.9%     -1.7%    no    +0.01   -0.21
+2026-11-13     22.00    28 2026-12-24        +4.3%     -1.7%    no    +0.22   +0.06
+2026-11-13     28.00    28 2026-12-24        +5.7%     -1.7%    no    -0.23   -0.20
+2026-11-13     60.00    28 2026-12-24        +3.7%     -1.7%    no    -0.02   +0.05
+2026-11-13     78.50    28 2026-12-24       +10.5%     -1.7%    no    +0.11   +0.28
+2026-11-20      4.00    23 2026-12-24        -5.7%     +7.5%    no    +0.01   -0.10
+2026-11-20      6.80    23 2026-12-24        -6.0%     +7.5%    no    -0.02   -0.15
+2026-11-20     11.65    23 2026-12-24        +0.3%     +7.5%   yes    +0.09   -0.13
+2026-11-20     22.00    23 2026-12-24        +3.3%     +7.5%   yes    +0.41   +0.15
+2026-11-20     28.00    23 2026-12-24        +2.3%     +7.5%   yes    -0.13   -0.16
+2026-11-20     60.00    23 2026-12-24        +0.0%     +7.5%    no    +0.12   +0.30
+2026-11-20     78.50    23 2026-12-24       +11.4%     +7.5%   yes    +0.01   +0.38
+2026-11-27      4.00    19 2026-12-24        -4.2%     +1.8%    no    +0.21   -0.02
+2026-11-27      6.80    19 2026-12-24       -11.7%     +1.8%    no    -0.24   -0.36
+2026-11-27     11.65    19 2026-12-24        +4.4%     +1.8%   yes    -0.40   -0.32
+2026-11-27     22.00    19 2026-12-24        +2.4%     +1.8%   yes    -0.36   -0.03
+2026-11-27     28.00    19 2026-12-24        +4.1%     +1.8%   yes    -0.08   -0.37
+2026-11-27     60.00    19 2026-12-24        -0.8%     +1.8%    no    +0.50   +0.23
+2026-11-27     78.50    19 2026-12-24        +8.0%     +1.8%   yes    +0.54   +0.49
+2026-12-04      4.00    14 2026-12-24        -4.5%     +1.8%    no    +0.19   -0.14
+2026-12-04      6.80    14 2026-12-24       -13.7%     +1.8%    no    -0.28   -0.66
+2026-12-04     11.65    14 2026-12-24        +3.0%     +1.8%   yes    -0.48   +0.12
+2026-12-04     22.00    14 2026-12-24        +2.4%     +1.8%   yes    -0.33   +0.34
+2026-12-04     28.00    14 2026-12-24        +1.1%     +1.8%   yes    -0.09   +0.09
+2026-12-04     60.00    14 2026-12-24        -3.4%     +1.8%    no    +0.62   +0.10
+2026-12-04     78.50    14 2026-12-24        +7.4%     +1.8%   yes    +0.51   +0.72
+2026-12-11      4.00     9 2026-12-24        -4.1%     +5.2%    no    +0.37   -0.34
+2026-12-11      6.80     9 2026-12-24       -14.8%     +5.2%    no    -0.23   -0.90
+2026-12-11     11.65     9 2026-12-24        +2.1%     +5.2%   yes    -0.59   +0.27
+2026-12-11     22.00     9 2026-12-24        +1.6%     +5.2%   yes    +0.06   +0.62
+2026-12-11     28.00     9 2026-12-24        -2.4%     +5.2%    no    +0.00   +0.29
+2026-12-11     60.00     9 2026-12-24        -2.2%     +5.2%    no    +0.74   +0.44
+2026-12-11     78.50     9 2026-12-24        +7.1%     +5.2%   yes    +0.45   +0.86
 2026-12-18      4.00     4 2026-12-24        -6.4%     +1.8%    no    +0.94   -0.65
 2026-12-18      6.80     4 2026-12-24        -4.2%     +1.8%    no    +0.10   +0.45
 2026-12-18     11.65     4 2026-12-24        +1.4%     +1.8%   yes    -0.68   +0.68
@@ -1221,24 +1371,23 @@ made          lag yr  bars through       projected    actual   dir  daily r  pat
 
 By cycle, over every elapsed projection:
     lag yr    n  direction   daily r   path r
-      4.00    1         0%     +0.94    -0.65
-      6.80    1         0%     +0.10    +0.45
-     11.65    1       100%     -0.68    +0.68
-     22.00    1       100%     -0.81    +0.61
-     28.00    1         0%     +0.16    -0.78
-     60.00    1         0%     -0.57    -0.82
-     78.50    1       100%     +0.50    +0.93
+      4.00    7        14%     +0.26    -0.28
+      6.80    7        14%     -0.12    -0.26
+     11.65    7        86%     -0.33    -0.02
+     22.00    7        86%     -0.12    +0.17
+     28.00    7        57%     -0.09    -0.25
+     60.00    6         0%     +0.23    +0.05
+     78.50    6        83%     +0.35    +0.61
 
-   all 7 projections: direction 43%, mean daily r -0.05
-   "always up" on the same windows: 100%
-   Every window scored so far went the same way, so that baseline is
-   degenerate and the comparison means nothing yet. It becomes the number
-   to beat once the record contains both up and down windows.
+   all 47 projections: direction 49%, mean daily r +0.02
+   "always up" on the same windows: 85%
+   A direction rate at or below that line is not forecasting anything —
+   it is the market's drift, which a constant guess collects for free.
 
-   1 distinct forecast date(s) scored. This is a running record, not a
+   7 distinct forecast date(s) scored. This is a running record, not a
    result: it needs many more weeks before the per-cycle rows mean anything.
 
-   wrote public/cycles/GSPC_named_scored.json (7 scored projections)
+   wrote public/cycles/GSPC_named_scored.json (47 scored projections)
 ```
 
 ## Pre-registered calls

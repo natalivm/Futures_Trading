@@ -29,6 +29,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # score_projections.py reads earlier scans back out of git history.
+          # The default shallow clone holds one commit, so every run scored one
+          # forecast date and overwrote the rest of the record.
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
