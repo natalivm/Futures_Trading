@@ -489,7 +489,12 @@ def main():
     args.lags = [float(x) for x in args.lag_years.split(",")] if args.lag_years else []
 
     if args.all:
-        paths = sorted(glob.glob(os.path.join(DATA_DIR, "*.csv")))
+        # The hourly files sit in the same folder, but offsets here are counted in
+        # trading days, so an hourly series would be scored as if each bar were a
+        # day. It also has timestamps where the projection expects dates, which
+        # crashed the sweep and left every market after ES_F_hourly unscanned.
+        paths = sorted(p for p in glob.glob(os.path.join(DATA_DIR, "*.csv"))
+                       if not p.endswith("_hourly.csv"))
     elif args.symbol:
         name = args.symbol.lstrip("^").replace("=", "_")
         paths = [os.path.join(DATA_DIR, f"{name}.csv")]
